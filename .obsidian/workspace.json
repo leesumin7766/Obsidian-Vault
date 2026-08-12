@@ -100,9 +100,33 @@
               "icon": "lucide-file",
               "title": "초과근무"
             }
+          },
+          {
+            "id": "7ded4bc791134cd1",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "e2163090194c19c7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "시험원/싸이웰시스템/정보.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "정보"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -277,20 +301,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9b19e726cf894e1e",
+  "active": "e2163090194c19c7",
   "lastOpenFiles": [
+    "시험원/싸이웰시스템/궁금한 정보.md",
+    "시험원/싸이웰시스템/정보.md",
+    "시험원/싸이웰시스템/정보",
+    "사무/초과근무.md",
+    "2026-11-28 (예정)빅분기 실기.md",
+    "2026-11-21 CSTS.md",
+    "2026-12-10 CTFL.md",
+    "2026-11-26 CTFL 접수.md",
+    "2026-10-24 정처기 실기.md",
+    "2026-09-21 정처기 실기 접수.md",
+    "2026-09-05 빅분기 필기.md",
     "2026-08-07.md",
     "무제.canvas",
     "Pasted image 20260723175419.png",
     "Pasted image 20260723175415.png",
     "README.md",
-    "시험원/싸이웰시스템/궁금한 정보.md",
     "시험원/시험원 체크리스트/4. 패치 전 성능시험.md",
     "시험원/매그파이컴퍼니/에이전트 질문 내역.md",
     "시험원/매그파이컴퍼니/정보.md",
     "시험원/매그파이컴퍼니/사양.md",
     "시험원/매그파이컴퍼니/궁금한 정보.md",
-    "사무/초과근무.md",
     "2026-08-03.md",
     "시험원/싸이웰시스템",
     "사무/회의 전결.md",
@@ -301,13 +334,6 @@
     "2026-06-22 정처기 실기 접수.md",
     "2026-06-17.md",
     "2026-06-19.md",
-    "2026-06-22.md",
-    "2026-06-24.md",
-    "2026-06-25.md",
-    "2026-06-30.md",
-    "2026-07-01.md",
-    "2026-07-02.md",
-    "2026-07-03.md",
     "시험원/매그파이컴퍼니",
     "사무",
     "시험원/브레인즈컴퍼니 EMS"
