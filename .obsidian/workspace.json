@@ -131,12 +131,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "시험원/싸이웰시스템/Xrdp 접속 과정.md",
+                "file": "시험원/싸이웰시스템/정보.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Xrdp 접속 과정"
+              "title": "정보"
             }
           }
         ],
@@ -317,8 +317,8 @@
   },
   "active": "db34b00ddb78ea9f",
   "lastOpenFiles": [
-    "시험원/싸이웰시스템/XOrg.md",
     "시험원/싸이웰시스템/Xrdp 접속 과정.md",
+    "시험원/싸이웰시스템/XOrg.md",
     "시험원/싸이웰시스템/정보.md",
     "시험원/싸이웰시스템/기본 명령어.md",
     "시험원/싸이웰시스템/궁금한 정보.md",
