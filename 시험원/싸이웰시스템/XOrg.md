@@ -16,3 +16,19 @@ dnf groupinstall -y "Virtualization Host"
 ```
 
 virt-viewer demo-guest1
+
+### 만약 원격 화면이 검은화면이라면(서버 정상)
+
+```
+rm -f /home/test1/.Xauthority
+```
+```
+# 2. Wayland 다시 꺼졌는지 확인 (재부팅하면 원복되는 경우 있음)
+cat /etc/gdm/custom.conf | grep Wayland
+```
+
+```
+# 3. xrdp 완전 재시작sudo systemctl restart xrdploginctl terminate-user test1ss -tlnp | grep 3389
+```
+하고 다시 원격 데스크톱 연결
+
