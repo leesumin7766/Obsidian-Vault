@@ -1,3 +1,5 @@
+GNOME(Standard) Wayland
+
 1. Session > SSH > `210.96.71.222:22`
 2. New SSH tunnel 클릭해서 설정
 	- Tools > MobaSSHTunnel > 왼쪽 아래 `New SSH tunnel` 클릭

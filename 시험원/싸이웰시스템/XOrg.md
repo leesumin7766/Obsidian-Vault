@@ -1,4 +1,6 @@
 
+GNOME Classic
+
 222 서버에 GNOME 데스크탑 + Xorg + RDP 서비스(3389) 3개를 깔아야 MobaXterm에서 3391로 RDP가 붙는다는 뜻입니다.
 
 ```
