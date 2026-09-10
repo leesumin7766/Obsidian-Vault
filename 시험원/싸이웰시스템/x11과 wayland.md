@@ -1,0 +1,1 @@
+https://velog.io/@firstclass9903/Linux-GUI-%EA%B5%AC%EC%A1%B0
