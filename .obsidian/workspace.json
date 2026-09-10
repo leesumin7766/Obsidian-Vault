@@ -152,9 +152,19 @@
               "icon": "lucide-file",
               "title": "최종 시험품"
             }
+          },
+          {
+            "id": "a83c29e498496c06",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
+            }
           }
         ],
-        "currentTab": 10
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -329,7 +339,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ec2756df872c19c5",
+  "active": "a83c29e498496c06",
   "lastOpenFiles": [
     "시험원/시험원 체크리스트/장비 관리.md",
     "시험원/시험원 체크리스트/10. 패치 후 성능 시험.md",
