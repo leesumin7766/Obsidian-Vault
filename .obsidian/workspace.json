@@ -162,9 +162,23 @@
               "icon": "calendar-glyph",
               "title": "Calendar"
             }
+          },
+          {
+            "id": "472665af0896ff77",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "사무/사소한 정보.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "사소한 정보"
+            }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -339,8 +353,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a83c29e498496c06",
+  "active": "472665af0896ff77",
   "lastOpenFiles": [
+    "시험원/시험원 체크리스트/최종 시험품.md",
     "시험원/시험원 체크리스트/장비 관리.md",
     "시험원/시험원 체크리스트/10. 패치 후 성능 시험.md",
     "시험원/시험원 체크리스트/11. 회귀시험.md",
@@ -367,7 +382,6 @@
     "시험원/시험원 체크리스트/9. 패치 후 보안 시험.md",
     "시험원/시험원 체크리스트/8. 시험환경 세부사양 및 구성도.md",
     "시험원/시험원 체크리스트/7. 테스트케이스 작성.md",
-    "시험원/시험원 체크리스트/6. 기능리스트 작성.md",
     "Pasted image 20260901141242.png",
     "Pasted image 20260820172025.png",
     "시험원/싸이웰시스템/정보",
