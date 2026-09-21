@@ -145,12 +145,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "시험원/시험원 체크리스트/최종 시험품.md",
+                "file": "사무/정보.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "최종 시험품"
+              "title": "정보"
+            }
+          },
+          {
+            "id": "dd5316a94b8d5e3f",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "calendar-glyph",
+              "title": "Calendar"
             }
           },
           {
@@ -166,9 +176,23 @@
               "icon": "lucide-file",
               "title": "2026-09-21"
             }
+          },
+          {
+            "id": "d2dd5a4f7e567828",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "사무/방화벽 BLUEMAX.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "방화벽 BLUEMAX"
+            }
           }
         ],
-        "currentTab": 10
+        "currentTab": 13
       }
     ],
     "direction": "vertical"
@@ -343,16 +367,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ec2756df872c19c5",
+  "active": "d2dd5a4f7e567828",
   "lastOpenFiles": [
-    "2026-09-21.md",
-    "사무/사소한 정보.md",
+    "사무/결재.md",
+    "사무/방화벽 BLUEMAX.md",
     "사무/정보.md",
+    "사무/사소한 정보.md",
+    "2026-10-25 정처기 실기.md",
     "시험원/시험원 체크리스트/최종 시험품.md",
+    "2026-09-21.md",
     "2026-09-15.md",
     "무제 1.base",
     "무제.base",
-    "사무/결재.md",
     "사무/초과근무.md",
     "시험원/싸이웰시스템/궁금한 정보.md",
     "시험원/싸이웰시스템/기본 명령어.md",
@@ -360,7 +386,6 @@
     "시험원/싸이웰시스템/VNC 구축 과정.md",
     "시험원/싸이웰시스템/Xrdp 접속 과정.md",
     "시험원/싸이웰시스템/XOrg.md",
-    "사무/방화벽 BLUEMAX.md",
     "사무/회의 전결.md",
     "시험원/시험원 체크리스트/장비 관리.md",
     "시험원/시험원 체크리스트/10. 패치 후 성능 시험.md",
@@ -373,7 +398,6 @@
     "2026-09-01.md",
     "시험원/싸이웰시스템/SCA 방식.md",
     "시험원/싸이웰시스템/정보.md",
-    "시험원/시험원 체크리스트/9. 패치 후 보안 시험.md",
     "Pasted image 20260901141242.png",
     "Pasted image 20260820172025.png",
     "시험원/싸이웰시스템/정보",
