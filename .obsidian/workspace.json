@@ -192,7 +192,7 @@
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -367,7 +367,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d2dd5a4f7e567828",
+  "active": "dd5316a94b8d5e3f",
   "lastOpenFiles": [
     "시험원/싸이웰시스템/Xrdp 접속 과정.md",
     "시험원/싸이웰시스템/XOrg.md",
