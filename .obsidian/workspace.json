@@ -197,12 +197,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "시험원/위블리스/ETL 이란.md",
+                "file": "시험원/위블리스/접속 정보.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ETL 이란"
+              "title": "접속 정보"
             }
           }
         ],
@@ -383,10 +383,10 @@
   },
   "active": "978cba0812da0d95",
   "lastOpenFiles": [
-    "image_20261014_111040.webp",
-    "시험원/위블리스/접속 정보.md",
     "시험원/위블리스/ETL 이란.md",
     "시험원/위블리스/정보.md",
+    "시험원/위블리스/접속 정보.md",
+    "image_20261014_111040.webp",
     "사무/방화벽 BLUEMAX.md",
     "사무/정보.md",
     "사무/결재.md",
