@@ -197,12 +197,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "사무/결재.md",
+                "file": "전 과정/3. 시험품/결함리호트.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "결재"
+              "title": "결함리호트"
             }
           }
         ],
@@ -381,8 +381,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "978cba0812da0d95",
+  "active": "9b19e726cf894e1e",
   "lastOpenFiles": [
+    "사무/결재.md",
+    "전 과정/3. 시험품/결함리호트.md",
+    "전 과정/3. 시험품/결함리포트",
     "사무/회의 전결.md",
     "사무/방화벽 BLUEMAX.md",
     "사무/사소한 정보.md",
@@ -404,7 +407,6 @@
     "전 과정/2. 계약",
     "전 과정/1. 시험인증신청",
     "전 과정",
-    "사무/결재.md",
     "시험원/브레인즈컴퍼니 EMS/궁금한정보.md",
     "시험원/브레인즈컴퍼니 EMS/시험환경.md",
     "시험원/시험원 체크리스트/3. 패치 전 보안 시험.md",
@@ -420,10 +422,8 @@
     "2026-10-02.md",
     "2026-09-21 정처기 실기 접수.md",
     "2026-09-21.md",
-    "2026-10-07.md",
     "시험원/위블리스",
     "무제 1.base",
-    "무제.base",
     "Pasted image 20260901141242.png",
     "무제.canvas",
     "Pasted image 20260723175419.png"
