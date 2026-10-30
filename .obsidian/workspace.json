@@ -375,8 +375,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -393,6 +392,7 @@
   },
   "active": "eaf2cc11ea5b365c",
   "lastOpenFiles": [
+    "GS인증",
     "전 과정/3. 시험품/결함리호트.md",
     "2026-10-29.md",
     "사무/결재.md",
@@ -431,7 +431,6 @@
     "2026-09-09.md",
     "2026-09-15.md",
     "2026-10-02.md",
-    "2026-09-21 정처기 실기 접수.md",
     "시험원/위블리스",
     "무제 1.base",
     "Pasted image 20260901141242.png",
