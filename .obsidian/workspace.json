@@ -219,14 +219,15 @@
             "id": "7ad4136a5b97db8d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
-                "mode": "source",
-                "source": false
+                "aFile": "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
+                "bFile": "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Flow"
+              "icon": "diff",
+              "title": "Diff: Flow  (Index)"
             }
           }
         ],
@@ -406,11 +407,11 @@
   },
   "active": "7ad4136a5b97db8d",
   "lastOpenFiles": [
+    "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/시험환경&접속정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/궁금한 정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/Flow.md",
-    "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
     "GS인증/템플릿(TTA-xx-xxxxx)",
     "시험원/시험원 체크리스트/장비 관리.md",
     "시험원/시험원 체크리스트/8. 시험환경 세부사양 및 구성도.md",
