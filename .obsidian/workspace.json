@@ -27,211 +27,26 @@
             "state": {
               "type": "full-calendar-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "full-calendar-view"
-            }
-          },
-          {
-            "id": "df27757485435f35",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "사무/회의 전결.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "회의 전결"
-            }
-          },
-          {
-            "id": "79ab9bc471d91d0b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-06-17.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-06-17"
-            }
-          },
-          {
-            "id": "c63454dcc66f6d51",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-06-18.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-06-18"
-            }
-          },
-          {
-            "id": "89881f2514f32598",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-07-03.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-07-03"
-            }
-          },
-          {
-            "id": "bbe241cac9dd8b07",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "사무/초과근무.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "초과근무"
-            }
-          },
-          {
-            "id": "7ded4bc791134cd1",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
               "icon": "calendar-glyph",
               "title": "Calendar"
             }
           },
           {
-            "id": "e2163090194c19c7",
+            "id": "eb1c71f316cbd661",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "사무/방화벽 BLUEMAX.md",
+                "file": "GS인증/치이카와(TTA-26-00002)/Flow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "방화벽 BLUEMAX"
-            }
-          },
-          {
-            "id": "db34b00ddb78ea9f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-09-07.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-09-07"
-            }
-          },
-          {
-            "id": "ec2756df872c19c5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "사무/정보.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "정보"
-            }
-          },
-          {
-            "id": "dd5316a94b8d5e3f",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "4f09d343cbbd3558",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-09-21.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-09-21"
-            }
-          },
-          {
-            "id": "d2dd5a4f7e567828",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "시험원/싸이웰시스템/궁금한 정보.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "궁금한 정보"
-            }
-          },
-          {
-            "id": "978cba0812da0d95",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-10-29.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-10-29"
-            }
-          },
-          {
-            "id": "eaf2cc11ea5b365c",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "7ad4136a5b97db8d",
-            "type": "leaf",
-            "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
-                "bFile": "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
-                "aRef": "HEAD",
-                "bRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: Flow  (Index)"
+              "title": "Flow"
             }
           }
         ],
-        "currentTab": 16
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -405,9 +220,26 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ad4136a5b97db8d",
+  "active": "eb1c71f316cbd661",
   "lastOpenFiles": [
     "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
+    "GS인증/치이카와(TTA-26-00002)/시험환경&접속정보.md",
+    "GS인증/치이카와(TTA-26-00002)/정보.md",
+    "GS인증/치이카와(TTA-26-00002)/궁금한 정보.md",
+    "GS인증/치이카와(TTA-26-00002)/Flow.md",
+    "GS인증/치이카와(TTA-26-00002)",
+    "GS인증/홍길동솔루션(TTA-26-00001)/시험환경&접속정보.md",
+    "사무/회의 전결.md",
+    "2026-06-17.md",
+    "2026-06-18.md",
+    "2026-07-03.md",
+    "사무/초과근무.md",
+    "사무/방화벽 BLUEMAX.md",
+    "2026-09-07.md",
+    "사무/정보.md",
+    "2026-09-21.md",
+    "시험원/싸이웰시스템/궁금한 정보.md",
+    "2026-10-29.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/시험환경&접속정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/궁금한 정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/정보.md",
@@ -418,22 +250,6 @@
     "전 과정/3. 시험품/결함리호트.md",
     "시험원/2026-06-03.md",
     "시험원/2026-06-02.md",
-    "시험원/2026-06-01.md",
-    "시험원/2026-05-29.md",
-    "시험원/2026-06-04.md",
-    "시험원/2026-06-08.md",
-    "시험원/2026-06-09.md",
-    "시험원/2026-06-10.md",
-    "시험원/2026-06-11.md",
-    "시험원/2026-06-15.md",
-    "시험원/2026-06-16.md",
-    "시험원/끄적.md",
-    "시험원/무제.md",
-    "시험원/시험원 체크리스트/7. 테스트케이스 작성.md",
-    "시험원/시험원 체크리스트/6. 기능리스트 작성.md",
-    "시험원/시험원 체크리스트/5. 1,2차 결함리포트 작성.md",
-    "시험원/시험원 체크리스트/4. 패치 전 성능시험.md",
-    "시험원/시험원 체크리스트/3. 패치 전 보안 시험.md",
     "GS인증/홍길동솔루션(TTA-26-00001)",
     "GS인증",
     "전 과정/3. 시험품/결함리포트",
@@ -447,7 +263,6 @@
     "전 과정/4. 시험",
     "전 과정/3. 시험품",
     "전 과정/2. 계약",
-    "전 과정/1. 시험인증신청",
     "Pasted image 20260901141242.png",
     "무제.canvas",
     "Pasted image 20260723175419.png"
