@@ -27,8 +27,8 @@
             "state": {
               "type": "full-calendar-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "full-calendar-view"
+              "icon": "calendar-glyph",
+              "title": "Calendar"
             }
           },
           {
@@ -220,8 +220,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "eb1c71f316cbd661",
+  "active": "9b19e726cf894e1e",
   "lastOpenFiles": [
+    "wiki/log.md",
+    "wiki/index.md",
+    "wiki/GS-인증-산출물-구조.md",
+    "wiki",
+    "raw/2026-11-02_산출물폴더구조.md",
+    "raw/2026-11-02_산출물구조인터뷰.md",
+    "raw",
+    "Pasted image 20261102225656.png",
+    "LLM wiki란.md",
+    "CLAUDE.md",
     "2026-10-30.md",
     "GS인증/치이카와(TTA-26-00002)/Flow.md",
     "GS인증/치이카와(TTA-26-00002)/궁금한 정보.md",
@@ -242,14 +252,7 @@
     "시험원/싸이웰시스템/궁금한 정보.md",
     "2026-10-29.md",
     "GS인증/템플릿(TTA-xx-xxxxx)/시험환경&접속정보.md",
-    "GS인증/템플릿(TTA-xx-xxxxx)/궁금한 정보.md",
-    "GS인증/템플릿(TTA-xx-xxxxx)/정보.md",
-    "GS인증/템플릿(TTA-xx-xxxxx)/Flow.md",
     "GS인증/템플릿(TTA-xx-xxxxx)",
-    "시험원/시험원 체크리스트/장비 관리.md",
-    "시험원/시험원 체크리스트/8. 시험환경 세부사양 및 구성도.md",
-    "전 과정/3. 시험품/결함리호트.md",
-    "시험원/2026-06-03.md",
     "GS인증/홍길동솔루션(TTA-26-00001)",
     "GS인증",
     "전 과정/3. 시험품/결함리포트",
@@ -261,8 +264,6 @@
     "전 과정/6. 홍보관련",
     "전 과정/5. 인증관련",
     "전 과정/4. 시험",
-    "전 과정/3. 시험품",
-    "전 과정/2. 계약",
     "Pasted image 20260901141242.png",
     "무제.canvas",
     "Pasted image 20260723175419.png"
