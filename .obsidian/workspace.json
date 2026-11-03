@@ -51,12 +51,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HUB.md",
+                "file": "2026-11-03.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HUB"
+              "title": "2026-11-03"
             }
           }
         ],
@@ -219,8 +219,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -238,10 +237,12 @@
   },
   "active": "cc8b944d03a1a235",
   "lastOpenFiles": [
+    "2026-12-10 CTFL.md",
+    "2026-11-26 CTFL 접수.md",
+    "2026-11-03.md",
     "HUB.md",
     "wiki/log.md",
     "CLAUDE.md",
-    "2026-11-03.md",
     "V&V/살루스케어/무제.md",
     "V&V/무제.md",
     "V&V/살루스케어",
@@ -268,8 +269,6 @@
     "2026-07-03.md",
     "사무/초과근무.md",
     "사무/방화벽 BLUEMAX.md",
-    "2026-09-07.md",
-    "사무/정보.md",
     "GS인증/템플릿(TTA-xx-xxxxx)",
     "GS인증/홍길동솔루션(TTA-26-00001)",
     "GS인증",
