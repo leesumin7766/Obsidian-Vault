@@ -135,7 +135,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 265.5
+    "width": 244.5
   },
   "right": {
     "id": "61d63ef741c6c4f7",
@@ -226,8 +226,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
