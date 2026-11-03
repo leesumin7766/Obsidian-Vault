@@ -4,63 +4,119 @@
     "type": "split",
     "children": [
       {
-        "id": "151603854352618a",
-        "type": "tabs",
+        "id": "4b7cb8028037d916",
+        "type": "split",
         "children": [
           {
-            "id": "a8730b13b8488202",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "시험원/시험원 체크리스트/2. 시험 시작.md",
-                "mode": "source",
-                "source": false
+            "id": "151603854352618a",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "a8730b13b8488202",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "시험원/시험원 체크리스트/2. 시험 시작.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "2. 시험 시작"
+                }
               },
-              "icon": "lucide-file",
-              "title": "2. 시험 시작"
-            }
+              {
+                "id": "3f6ed7ee675eccbf",
+                "type": "leaf",
+                "state": {
+                  "type": "full-calendar-view",
+                  "state": {},
+                  "icon": "calendar-glyph",
+                  "title": "Calendar"
+                }
+              },
+              {
+                "id": "eb1c71f316cbd661",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "LLM wiki란.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "LLM wiki란"
+                }
+              },
+              {
+                "id": "cc8b944d03a1a235",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "2026-11-03.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "2026-11-03"
+                }
+              }
+            ],
+            "currentTab": 3
           },
           {
-            "id": "3f6ed7ee675eccbf",
-            "type": "leaf",
-            "state": {
-              "type": "full-calendar-view",
-              "state": {},
-              "icon": "calendar-glyph",
-              "title": "Calendar"
-            }
-          },
-          {
-            "id": "eb1c71f316cbd661",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "LLM wiki란.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "LLM wiki란"
-            }
-          },
-          {
-            "id": "cc8b944d03a1a235",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-11-03.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-11-03"
-            }
+            "id": "a6c220f42cef61c2",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "64b3cc360dd86666",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "C:\\Users\\hojun\\OneDrive\\문서\\Obsidian Vault",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "C:\\Windows\\System32\\cmd.exe",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "win32": true
+                        },
+                        "pythonExecutable": "",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "win32IntegratedDefault",
+                      "serial": null,
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-bezel",
+                  "title": "C:\\Windows\\System32\\conhost.exe"
+                }
+              }
+            ]
           }
         ],
-        "currentTab": 3
+        "direction": "horizontal"
       }
     ],
     "direction": "vertical"
@@ -235,11 +291,11 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "cc8b944d03a1a235",
+  "active": "64b3cc360dd86666",
   "lastOpenFiles": [
+    "2026-11-03.md",
     "2026-12-10 CTFL.md",
     "2026-11-26 CTFL 접수.md",
-    "2026-11-03.md",
     "HUB.md",
     "wiki/log.md",
     "CLAUDE.md",
