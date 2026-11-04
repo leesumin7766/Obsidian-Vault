@@ -10,7 +10,7 @@
           {
             "id": "2802a0499caad2c7",
             "type": "tabs",
-            "dimension": 24.423076923076923,
+            "dimension": 69.23076923076923,
             "children": [
               {
                 "id": "fbe482c4a6f6834d",
@@ -32,14 +32,14 @@
                 "id": "3929baec3f9648bc",
                 "type": "leaf",
                 "state": {
-                  "type": "markdown",
+                  "type": "split-diff-view",
                   "state": {
-                    "file": "LLM wiki란.md",
-                    "mode": "source",
-                    "source": false
+                    "aFile": ".obsidian/workspace.json",
+                    "bFile": ".obsidian/workspace.json",
+                    "aRef": ""
                   },
-                  "icon": "lucide-file",
-                  "title": "LLM wiki란"
+                  "icon": "diff",
+                  "title": "Diff: workspace.json  (Working Tree)"
                 }
               }
             ],
@@ -48,7 +48,7 @@
           {
             "id": "a94c9eb9b9077dd8",
             "type": "tabs",
-            "dimension": 75.57692307692308,
+            "dimension": 30.76923076923077,
             "children": [
               {
                 "id": "135ef29f678cb929",
@@ -255,8 +255,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 539.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -272,14 +271,16 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "135ef29f678cb929",
+  "active": "24e2feb408e3929c",
   "lastOpenFiles": [
+    "wiki/GS-인증-산출물-구조.md",
+    "wiki/index.md",
+    "wiki/log.md",
     "CLAUDE.md.tmp.34820.f233b8fd50ed",
     "CLAUDE.md.tmp.34820.f58c0d342365",
     "raw/2026-11-02_산출물구조인터뷰.md",
     "raw/2026-11-02_산출물구조인터뷰.md.tmp.34820.a373d2b75598",
     "LLM wiki란.md",
-    "wiki/GS-인증-산출물-구조.md",
     "wiki/GS-인증-산출물-구조.md.tmp.34820.530e359c4d70",
     "Pasted image 20261102225656.png",
     "raw/2026-11-02_산출물폴더구조.md",
@@ -289,11 +290,8 @@
     "CLAUDE.md.tmp.34820.dcc70d1cc541",
     "CLAUDE.md.tmp.34820.fa41f7c6c429",
     "CLAUDE.md.tmp.34820.a7458237200c",
-    "wiki/index.md",
-    "wiki/log.md",
     "README.md",
     "wiki/index.md.tmp.15892.6610c3ed18c0",
-    "CLAUDE.md.tmp.15892.9e6ed2d07376",
     "raw/README.md",
     "Pasted image 20260909091736.png",
     "Pasted image 20260820172025.png",
