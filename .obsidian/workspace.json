@@ -18,12 +18,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "wiki/log.md",
+                    "file": "V&V/살루스케어/TC1.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "log"
+                  "title": "TC1"
                 }
               }
             ]
@@ -73,7 +73,7 @@
                   },
                   "pinned": true,
                   "icon": "terminal:tab-bezel",
-                  "title": "cmd"
+                  "title": "C:\\Windows\\System32\\cmd.exe"
                 }
               }
             ]
@@ -157,7 +157,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "2026-11-03.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -249,12 +248,17 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "169109e3d9a28cd9",
+  "active": "e4847c9ecd4b0ca3",
   "lastOpenFiles": [
+    "V&V/살루스케어/TC1.md",
+    "2026-11-10.md",
+    "V&V/살루스케어",
+    "V&V",
     "2026-11-09.md",
     "2026-11-09 - DESKTOP-JA2IHD6.md",
-    "2026-11-08.md",
     "2026-11-08 - DESKTOP-JA2IHD6.md",
+    "wiki/log.md",
+    "2026-11-08.md",
     "wiki/index.md",
     "wiki/GS-인증-산출물-구조.md",
     "2026-11-06.md",
