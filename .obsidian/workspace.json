@@ -1,0 +1,281 @@
+{
+  "main": {
+    "id": "56141120bd672ed8",
+    "type": "split",
+    "children": [
+      {
+        "id": "a1f4c70655eaada1",
+        "type": "split",
+        "children": [
+          {
+            "id": "910e4e90ffc2106d",
+            "type": "tabs",
+            "dimension": 71.125,
+            "children": [
+              {
+                "id": "169109e3d9a28cd9",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "wiki/log.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "log"
+                }
+              }
+            ]
+          },
+          {
+            "id": "e6d0d3f335f0637b",
+            "type": "tabs",
+            "dimension": 28.875,
+            "children": [
+              {
+                "id": "e4847c9ecd4b0ca3",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "C:\\Users\\TTA01\\Desktop\\Obsidian-Vault",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "C:\\Windows\\System32\\cmd.exe",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "win32": true
+                        },
+                        "pythonExecutable": "",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "win32IntegratedDefault",
+                      "serial": null,
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-bezel",
+                  "title": "cmd"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4809d7dfffc2153f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1696a3dfe97e101f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19a623cadea64828",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "66d165f1d48cef6d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "37723e019dbb5381",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 242.5
+  },
+  "right": {
+    "id": "cd976ea4c3102b02",
+    "type": "split",
+    "children": [
+      {
+        "id": "039d2a6e9b6b6793",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2985374b60a30fc7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2026-11-03.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "611f4bde7931220e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2026-11-03.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "9bcd3eca0ab19bfc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "ec9053842a69fd89",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "2852b3def8c0a209",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2026-11-03.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false,
+      "obsidian-full-calendar:Open Full Calendar": false,
+      "obsidian-git:Open Git source control": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "169109e3d9a28cd9",
+  "lastOpenFiles": [
+    "2026-11-09.md",
+    "2026-11-09 - DESKTOP-JA2IHD6.md",
+    "2026-11-08.md",
+    "2026-11-08 - DESKTOP-JA2IHD6.md",
+    "wiki/index.md",
+    "wiki/GS-인증-산출물-구조.md",
+    "2026-11-06.md",
+    "2026-11-21 CSTS.md",
+    "사무/회의 전결.md",
+    "사무/초과근무.md",
+    "사무/사소한 정보.md",
+    "사무/정보.md",
+    "README.md",
+    "LLM wiki란.md",
+    "image_20261014_111040.webp",
+    "HUB.md",
+    "2026-11-28 (예정)빅분기 실기.md",
+    "2026-11-26 CTFL 접수.md",
+    "CLAUDE.md",
+    "할 일 메모.md",
+    "무제 1.base",
+    "무제.base",
+    "2026-12-10 CTFL.md",
+    "2026-11-05.md",
+    "2026-11-04.md",
+    "2026-11-03.md"
+  ]
+}

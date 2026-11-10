@@ -1,3 +1,4 @@
 # Obsidian 화면 상태(열린 탭·창 배치). PC마다 다르고 수시로 바뀌어 동기화할 때마다 충돌하므로 git 으로 관리하지 않는다
 **/.obsidian/workspace.json
 **/.obsidian/workspace-mobile.json
+.obsidian/graph.json
