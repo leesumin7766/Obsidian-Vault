@@ -157,7 +157,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "사무/회의 전결.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -232,8 +231,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -249,8 +247,9 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "169109e3d9a28cd9",
+  "active": "e4847c9ecd4b0ca3",
   "lastOpenFiles": [
+    "사무/회의 전결.md",
     "V&V/살루스케어/무제.md",
     "V&V/살루스케어/TC1.md",
     "2026-11-10.md",
@@ -265,7 +264,6 @@
     "wiki/GS-인증-산출물-구조.md",
     "2026-11-06.md",
     "2026-11-21 CSTS.md",
-    "사무/회의 전결.md",
     "사무/초과근무.md",
     "사무/사소한 정보.md",
     "사무/정보.md",
