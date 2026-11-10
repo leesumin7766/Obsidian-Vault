@@ -18,12 +18,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "V&V/살루스케어/TC1.md",
+                    "file": "V&V/살루스케어/무제.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "TC1"
+                  "title": "무제"
                 }
               }
             ]
@@ -157,6 +157,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "V&V/살루스케어/무제.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -248,9 +249,10 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "e4847c9ecd4b0ca3",
+  "active": "169109e3d9a28cd9",
   "lastOpenFiles": [
     "V&V/살루스케어/TC1.md",
+    "V&V/살루스케어/무제.md",
     "2026-11-10.md",
     "V&V/살루스케어",
     "V&V",
@@ -279,7 +281,6 @@
     "무제.base",
     "2026-12-10 CTFL.md",
     "2026-11-05.md",
-    "2026-11-04.md",
-    "2026-11-03.md"
+    "2026-11-04.md"
   ]
 }
