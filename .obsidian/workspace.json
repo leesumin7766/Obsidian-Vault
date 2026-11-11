@@ -56,12 +56,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-10 - TTA.md",
+                "file": "시험원/시험원 체크리스트/11. 회귀시험.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-10 - TTA"
+              "title": "11. 회귀시험"
             }
           }
         ],
@@ -201,7 +201,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2026-11-10 - TTA.md",
+                "file": "시험원/시험원 체크리스트/11. 회귀시험.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,8 +243,12 @@
   },
   "active": "81854956b74e3266",
   "lastOpenFiles": [
-    "할 일 메모.md",
+    "시험원/시험원 체크리스트/10. 패치 후 성능 시험.md",
+    "시험원/시험원 체크리스트/9. 패치 후 보안 시험.md",
+    "2026-11-11 - TTA.md",
+    "2026-11-11.md",
     "2026-11-10 - TTA.md",
+    "할 일 메모.md",
     "2026-11-21 CSTS.md",
     "2026-11-10.md",
     "2026-11-09.md",
@@ -267,10 +271,6 @@
     "사무/방화벽 BLUEMAX.md",
     "무제.base",
     "무제 1.base",
-    "CLAUDE.md",
-    "HUB.md",
-    "wiki/log.md",
-    "2026-11-03.md",
     "V&V/살루스케어",
     "V&V",
     "wiki",
