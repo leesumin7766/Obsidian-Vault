@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/log.md",
+                "file": "raw/2026-11-02_산출물폴더구조.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "log"
+              "title": "2026-11-02_산출물폴더구조"
             }
           }
         ]
@@ -196,13 +196,14 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "24e2feb408e3929c",
+  "active": "f622c85be035dd47",
   "lastOpenFiles": [
+    "raw/2026-11-02_산출물구조인터뷰.md",
+    "wiki/log.md",
     "할 일 메모.md",
     "2026-11-06.md",
     "2026-11-05.md",
     "2026-11-04.md",
-    "wiki/log.md",
     "2026-11-08.md",
     "2026-11-09.md",
     "2026-11-09 - DESKTOP-JA2IHD6.md",
@@ -222,7 +223,6 @@
     "wiki/index.md",
     "CLAUDE.md.tmp.34820.f233b8fd50ed",
     "CLAUDE.md.tmp.34820.f58c0d342365",
-    "raw/2026-11-02_산출물구조인터뷰.md",
     "raw/2026-11-02_산출물구조인터뷰.md.tmp.34820.a373d2b75598",
     "wiki/GS-인증-산출물-구조.md.tmp.34820.530e359c4d70",
     "Pasted image 20261102225656.png",
