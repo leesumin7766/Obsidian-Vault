@@ -4,38 +4,21 @@
     "type": "split",
     "children": [
       {
-<<<<<<< HEAD
-        "id": "f81e1292e911bc95",
+        "id": "3ba273d53d2b9fe9",
         "type": "tabs",
         "children": [
           {
-            "id": "341f2f1d43e65a25",
-=======
-        "id": "05f46380a1e14efc",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "eb995724f15e0501",
->>>>>>> origin/main
+            "id": "124857af0dd57cec",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-<<<<<<< HEAD
-                "aFile": "사무/회의 전결.md",
-                "bFile": "사무/회의 전결.md",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: 회의 전결  (Working Tree)"
-=======
-                "file": "V&V/살루스케어/무제.md",
+                "file": "LLM wiki란.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "무제"
->>>>>>> origin/main
+              "title": "LLM wiki란"
             }
           }
         ]
@@ -97,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 203.5
+    "width": 265.5
   },
   "right": {
     "id": "61d63ef741c6c4f7",
@@ -174,7 +157,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "V&V/살루스케어/무제.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,7 +180,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 242.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,13 +196,27 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "9b19e726cf894e1e",
+  "active": "124857af0dd57cec",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "사무/파일(결과서,성적서 등) 작성 규칙.md",
-    "사무/LLM지침 정리.md",
-    "raw/perf-test-measurement-guide.md",
+    "Pasted image 20260723175415.png",
+    "Pasted image 20260820172025.png",
+    "Pasted image 20260901141242.png",
+    "Pasted image 20260909091736.png",
+    "Pasted image 20261102225656.png",
+    "README.md",
+    "CLAUDE.md",
+    "할 일 메모.md",
+    "무제.base",
+    "무제 1.base",
     "V&V/살루스케어/무제.md",
+    "사무/LLM지침 정리.md",
+    "사무/결재.md",
+    "사무/초과근무.md",
+    "사무/파일(결과서,성적서 등) 작성 규칙.md",
+    "사무/회의 전결.md",
+    "사무/정보.md",
+    "전 과정/3. 시험품/결함리호트.md",
+    "raw/perf-test-measurement-guide.md",
     "V&V/살루스케어/TC1.md",
     "V&V/살루스케어",
     "V&V",
@@ -231,78 +227,19 @@
     "raw/2026-11-02_산출물폴더구조.md",
     "raw/2026-11-02_산출물구조인터뷰.md",
     "wiki/log.md",
-    "할 일 메모.md",
     "2026-11-06.md",
     "2026-11-05.md",
     "2026-11-04.md",
     "2026-11-08.md",
     "2026-11-09.md",
-    "2026-11-09 - DESKTOP-JA2IHD6.md",
-    "2026-11-08 - DESKTOP-JA2IHD6.md",
-    "사무/회의 전결.md",
-    "사무/초과근무.md",
-    "사무/정보.md",
-    "사무/사소한 정보.md",
-    "사무/방화벽 BLUEMAX.md",
     "무제",
     "image_20261014_111040.webp",
     "CLAUDE.md.tmp.34820.f233b8fd50ed",
     "CLAUDE.md.tmp.34820.f58c0d342365",
     "raw/2026-11-02_산출물구조인터뷰.md.tmp.34820.a373d2b75598",
     "wiki/GS-인증-산출물-구조.md.tmp.34820.530e359c4d70",
-    "Pasted image 20261102225656.png",
     "raw/2026-11-02_산출물폴더구조.md.tmp.34820.c77d0f4785b7",
-    "CLAUDE.md.tmp.34820.8f5950a7e521",
-    "CLAUDE.md.tmp.34820.dcc70d1cc541",
-    "Pasted image 20260909091736.png",
-    "Pasted image 20260820172025.png",
-    "Pasted image 20260723175415.png",
     "Pasted image 20261026142714.png",
-=======
-    "V&V/살루스케어/TC1.md",
-    "V&V/살루스케어/무제.md",
-    "raw/perf-test-measurement-guide.md",
-    "2026-11-11 - TTA.md",
-    "시험원/위블리스/DAG와 데이터 리니지.md",
-    "시험원/위블리스/접속 정보.md",
-    "시험원/위블리스/정보.md",
-    "raw/2026-11-02_산출물폴더구조.md",
-    "raw/무제.md",
-    "시험원/시험원 체크리스트/10. 패치 후 성능 시험.md",
-    "시험원/시험원 체크리스트/4. 패치 전 성능시험.md",
-    "시험원/시험원 체크리스트/2. 시험 시작.md",
-    "시험원/시험원 체크리스트/1. 시험 착수 및 환경 구성.md",
-    "wiki/index.md",
-    "wiki/log.md",
-    "wiki/GS-인증-산출물-구조.md",
-    "사무/LLM지침 정리.md",
-    "사무/방화벽 BLUEMAX.md",
-    "사무/사소한 정보.md",
-    "사무/정보.md",
-    "사무/결재.md",
-    "사무/초과근무.md",
-    "사무/파일(결과서,성적서 등) 작성 규칙.md",
-    "2026-11-11.md",
-    "사무/회의 전결.md",
-    "시험원/시험원 체크리스트/11. 회귀시험.md",
-    "무제.base",
-    "무제 1.base",
-    "V&V/살루스케어",
-    "V&V",
-    "wiki",
-    "raw",
-    "Pasted image 20261102225656.png",
-    "GS인증/치이카와(TTA-26-00002)",
-    "GS인증/템플릿(TTA-xx-xxxxx)",
-    "GS인증/홍길동솔루션(TTA-26-00001)",
-    "GS인증",
-    "Pasted image 20261026142714.png",
-    "Pasted image 20260723175415.png",
-    "Pasted image 20260909091736.png",
-    "Pasted image 20260820172025.png",
-    "image_20261014_111040.webp",
->>>>>>> origin/main
-    "Pasted image 20260901141242.png",
     "무제.canvas",
     "Pasted image 20260723175419.png"
   ]
