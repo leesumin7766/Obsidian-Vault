@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-16.md",
+                "file": "2026-11-17 - TTA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-16"
+              "title": "2026-11-17 - TTA"
             }
           }
         ]
@@ -157,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2026-11-16.md",
+                "file": "2026-11-17 - TTA.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,8 +199,10 @@
   },
   "active": "eb995724f15e0501",
   "lastOpenFiles": [
-    "2026-11-11.md",
+    "2026-11-17.md",
+    "2026-11-17 - TTA.md",
     "2026-11-16.md",
+    "2026-11-11.md",
     "2026-11-10 - TTA.md",
     "2026-11-11 - TTA.md",
     "V&V/살루스케어/무제.md",
@@ -223,8 +225,6 @@
     "사무/사소한 정보.md",
     "사무/정보.md",
     "사무/결재.md",
-    "사무/초과근무.md",
-    "사무/파일(결과서,성적서 등) 작성 규칙.md",
     "무제.base",
     "무제 1.base",
     "V&V/살루스케어",
