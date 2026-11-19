@@ -11,14 +11,14 @@
             "id": "eb995724f15e0501",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "2026-11-19.md",
-                "mode": "source",
-                "source": false
+                "aFile": "2026-11-19.md",
+                "bFile": "2026-11-19.md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "2026-11-19"
+              "icon": "diff",
+              "title": "Diff: 2026-11-19  (Working Tree)"
             }
           }
         ]
@@ -197,10 +197,11 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "eb995724f15e0501",
+  "active": "24e2feb408e3929c",
   "lastOpenFiles": [
-    "사무/파일(결과서,성적서 등) 작성 규칙.md",
     "2026-11-19.md",
+    "2026-11-19 - TTA.md",
+    "사무/파일(결과서,성적서 등) 작성 규칙.md",
     "사무/사소한 정보.md",
     "사무/정보.md",
     "사무/방화벽 BLUEMAX.md",
@@ -225,7 +226,6 @@
     "시험원/시험원 체크리스트/2. 시험 시작.md",
     "시험원/시험원 체크리스트/1. 시험 착수 및 환경 구성.md",
     "wiki/index.md",
-    "wiki/log.md",
     "무제.base",
     "무제 1.base",
     "V&V/살루스케어",
