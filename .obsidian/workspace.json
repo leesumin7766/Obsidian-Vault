@@ -11,14 +11,14 @@
             "id": "eb995724f15e0501",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "2026-11-19.md",
-                "bFile": "2026-11-19.md",
-                "aRef": ""
+                "file": "2026-11-19.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: 2026-11-19  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "2026-11-19"
             }
           }
         ]
@@ -197,7 +197,7 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "24e2feb408e3929c",
+  "active": "eb995724f15e0501",
   "lastOpenFiles": [
     "2026-11-19.md",
     "2026-11-19 - TTA.md",
