@@ -23,7 +23,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GS인증/치이카와(TTA-26-00002)/Flow.md",
+                "file": "GS인증/2치이카와(TTA-26-00002)/Flow.md",
                 "mode": "source",
                 "source": false
               },
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GS인증/치이카와(TTA-26-00002)/궁금한 정보.md",
+                "file": "GS인증/2치이카와(TTA-26-00002)/궁금한 정보.md",
                 "mode": "source",
                 "source": false
               },
@@ -51,7 +51,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GS인증/치이카와(TTA-26-00002)/궁금한 정보.md",
+                "file": "GS인증/2치이카와(TTA-26-00002)/궁금한 정보.md",
                 "mode": "source",
                 "source": false
               },
@@ -65,7 +65,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GS인증/치이카와(TTA-26-00002)/시험환경&접속정보.md",
+                "file": "GS인증/2치이카와(TTA-26-00002)/시험환경&접속정보.md",
                 "mode": "source",
                 "source": false
               },
@@ -79,12 +79,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HUB.md",
+                "file": "할 일 메모.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HUB"
+              "title": "할 일 메모"
             }
           }
         ],
@@ -266,8 +266,17 @@
   },
   "active": "b9313327823b24de",
   "lastOpenFiles": [
-    "CLAUDE.md",
+    "V&V/한호산업/정보.md",
+    "GS인증/2치이카와(TTA-26-00002)/Flow.md",
+    "GS인증/홍길동솔루션(TTA-26-00001)/Flow.md",
+    "GS인증/홍길동솔루션(TTA-26-00001)/정보.md",
+    "GS인증/홍길동솔루션(TTA-26-00001)/시험환경&접속정보.md",
+    "GS인증/홍길동솔루션(TTA-26-00001)/궁금한 정보.md",
+    "GS인증/엑스아이티(TTA-26-02615)/시험환경&접속정보.md",
+    "GS인증/엑스아이티(TTA-26-02615)/궁금한 정보.md",
+    "GS인증/엑스아이티(TTA-26-02615)/정보.md",
     "HUB.md",
+    "CLAUDE.md",
     "LLM wiki란.md",
     "할 일 메모.md",
     "무제 1.base",
@@ -279,27 +288,18 @@
     "사무/사소한 정보.md",
     "사무/정보.md",
     "사무/수리법.md",
-    "GS인증/치이카와(TTA-26-00002)/정보.md",
-    "GS인증/치이카와(TTA-26-00002)/시험환경&접속정보.md",
-    "GS인증/치이카와(TTA-26-00002)/궁금한 정보.md",
-    "GS인증/엑스아이티(TTA-26-02615)/정보.md",
-    "GS인증/엑스아이티(TTA-26-02615)/시험환경&접속정보.md",
-    "GS인증/엑스아이티(TTA-26-02615)/궁금한 정보.md",
+    "GS인증/2치이카와(TTA-26-00002)/정보.md",
+    "GS인증/2치이카와(TTA-26-00002)/시험환경&접속정보.md",
+    "GS인증/2치이카와(TTA-26-00002)/궁금한 정보.md",
     "wiki/GS-인증-산출물-구조.md",
     "V&V/한호산업",
     "wiki/log.md",
     "wiki/index.md",
-    "GS인증/치이카와(TTA-26-00002)/Flow.md",
     "GS인증/1템플릿(TTA-xx-xxxxx)/Flow.md",
     "시험원/엑스아이티/정보.md",
     "GS인증/엑스아이티(TTA-26-02615)",
     "시험원/모닝아이티/정보.md",
     "2026-11-30.md",
-    "2026-11-30 - TTA.md",
-    "시험원/모닝아이티/궁금한 정보.md",
-    "사무/초과근무.md",
-    "2026-11-27.md",
-    "2026-11-27 - TTA.md",
     "Pasted image 20261124141421.png",
     "Pasted image 20261124141400.png",
     "시험원/엑스아이티",
