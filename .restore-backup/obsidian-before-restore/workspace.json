@@ -1,0 +1,243 @@
+{
+  "main": {
+    "id": "de6be4de47ab3f67",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6743d0b562dc2ce",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b052a7a940a6f24a",
+            "type": "leaf",
+            "state": {
+              "type": "full-calendar-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "full-calendar-view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c4e6e343287700c",
+    "type": "split",
+    "children": [
+      {
+        "id": "42906ef487ad9ada",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b19e726cf894e1e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "파일 탐색기"
+            }
+          },
+          {
+            "id": "c12a97151d633d1f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "검색"
+            }
+          },
+          {
+            "id": "803f2b4fcc6d7f2c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "북마크"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 232.5
+  },
+  "right": {
+    "id": "61d63ef741c6c4f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "7583a4dea8c7b5da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df40b45e603a6af0",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "시험원/싸이웰시스템/궁금한 정보.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "백링크"
+            }
+          },
+          {
+            "id": "4dc673fa084515cd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "나가는 링크"
+            }
+          },
+          {
+            "id": "a52d7fe69fbec519",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "태그"
+            }
+          },
+          {
+            "id": "f5d4495c0fd15eb8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "모든 속성"
+            }
+          },
+          {
+            "id": "8e7d8859bfab810a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2026-11-17 - TTA.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "개요"
+            }
+          },
+          {
+            "id": "24e2feb408e3929c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "git-view"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:빠른 전환기 열기": false,
+      "graph:그래프 뷰 열기": false,
+      "canvas:새 캔버스 만들기": false,
+      "daily-notes:오늘의 일일 노트 열기": false,
+      "templates:템플릿 삽입": false,
+      "command-palette:명령어 팔레트 열기": false,
+      "bases:새 베이스 생성하기": false
+    }
+  },
+  "active": "9b19e726cf894e1e",
+  "lastOpenFiles": [
+    "HUB.md",
+    "CLAUDE.md",
+    "시험원/1시험원 체크리스트/5. 1,2차 결함리포트 작성.md",
+    "시험원/1시험원 체크리스트/3. 패치 전 보안 시험.md",
+    "GS인증/엑스아이티(TTA-26-02615)/시험환경&접속정보.md",
+    "GS인증/엑스아이티(TTA-26-02615)/정보.md",
+    "GS인증/엑스아이티(TTA-26-02615)/궁금한 정보.md",
+    "시험원/1시험원 체크리스트/최종 시험품.md",
+    "시험원/1시험원 체크리스트/장비 관리.md",
+    "사무/LLM지침 정리.md",
+    "사무/회의 전결.md",
+    "사무/파일(결과서,성적서 등) 작성 규칙.md",
+    "사무/초과근무.md",
+    "사무/정보.md",
+    "사무/수리법.md",
+    "사무/방화벽 BLUEMAX.md",
+    "GS인증/2치이카와(TTA-26-00002)/시험환경&접속정보.md",
+    "시험원/끄적.md",
+    "시험원/2026-06-16.md",
+    "시험원/2026-06-15.md",
+    "시험원/2026-06-01.md",
+    "시험원/2026-05-28.md",
+    "시험원/2026-05-20.md",
+    "시험원/2026-05-19.md",
+    "시험원/2026-05-18.md",
+    "시험원/1시험원 체크리스트/1. 시험 착수 및 환경 구성.md",
+    "무제 1.base",
+    "image_20261014_111040.webp",
+    "Pasted image 20260909091736.png",
+    "Pasted image 20260901141242.png",
+    "Pasted image 20260820172025.png",
+    "Pasted image 20260723175415.png",
+    "V&V/한호산업",
+    "GS인증/엑스아이티(TTA-26-02615)",
+    "Pasted image 20261124141421.png",
+    "Pasted image 20261124141400.png",
+    "시험원/엑스아이티",
+    "시험원/모닝아이티",
+    "사무/수리법",
+    "무제.base",
+    "V&V/살루스케어",
+    "V&V",
+    "wiki",
+    "Pasted image 20261102225656.png",
+    "Pasted image 20261026142714.png",
+    "무제.canvas",
+    "Pasted image 20260723175419.png"
+  ]
+}

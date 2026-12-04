@@ -3,3 +3,5 @@
 **/.obsidian/workspace-mobile.json
 .obsidian/graph.json
 /.obsidian/workspace.json
+# 플러그인 설정(토큰 등 비밀값 포함 가능) - git 으로 관리하지 않는다
+.obsidian/plugins/git-obsi-sync/data.json
